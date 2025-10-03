@@ -1,0 +1,6 @@
+.hero { display:flex; gap:1rem; align-items:center; background:#eef2f7; padding:1rem; border-radius:10px; margin-bottom:1rem; }
+.heroText h1 { font-size:1.6rem; margin-bottom:0.25rem; }
+.sectionTitle { margin:1rem 0; font-size:1.25rem; }
+.grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(240px,1fr)); gap:1rem; }
+.about { margin-top:2rem; padding:1rem; background:#fff; border-radius:8px; box-shadow: 0 1px 3px rgba(2,6,23,0.05); }
+@media (max-width:600px){ .hero { flex-direction:column; text-align:center } }
